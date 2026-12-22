@@ -509,6 +509,142 @@
       animation: pulse 1s infinite;
     }
   </style>
+
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style id="ai-mirror-glass">
+  :root {
+    --mg-c1: #10b981; --mg-c2: #fbbf24; --mg-c3: #06b6d4;
+    --primary: #10b981 !important;
+    --primary-hover: #fbbf24 !important;
+    --primary-glow: #10b9814a !important;
+    --radius: 20px !important;
+  }
+  [data-mg-theme="cyan"]     { --primary:#0ea5e9!important; --mg-c1:#0ea5e9; --mg-c2:#6366f1; --mg-c3:#22d3ee; }
+  [data-mg-theme="violet"]   { --primary:#8b5cf6!important; --mg-c1:#8b5cf6; --mg-c2:#ec4899; --mg-c3:#38bdf8; }
+  [data-mg-theme="emerald"]  { --primary:#10b981!important; --mg-c1:#10b981; --mg-c2:#06b6d4; --mg-c3:#34d399; }
+  [data-mg-theme="gold"]     { --primary:#f59e0b!important; --mg-c1:#f59e0b; --mg-c2:#a855f7; --mg-c3:#fbbf24; }
+  [data-mg-theme="rose"]     { --primary:#f43f5e!important; --mg-c1:#f43f5e; --mg-c2:#fb923c; --mg-c3:#c084fc; }
+  [data-mg-theme="midnight"] { --primary:#6366f1!important; --mg-c1:#6366f1; --mg-c2:#22d3ee; --mg-c3:#a855f7; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Poppins', system-ui, -apple-system, sans-serif !important;
+    background-attachment: fixed !important;
+  }
+  h1, h2, h3, .kpi-value, .stat-value, .brand-title, .page-title, .profile-name {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif !important;
+    letter-spacing: -0.028em !important;
+  }
+  .center-script {
+    font-family: 'Instrument Serif', serif !important;
+    font-style: italic !important;
+    background: linear-gradient(120deg, var(--mg-c1), var(--mg-c2), var(--mg-c3)) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    color: transparent !important;
+  }
+  html.dark body, body.dark {
+    background-color: #06050d !important;
+    background-image:
+      radial-gradient(62rem 40rem at 8% 4%, color-mix(in srgb, var(--mg-c1) 28%, transparent), transparent 56%),
+      radial-gradient(52rem 38rem at 92% 10%, color-mix(in srgb, var(--mg-c2) 22%, transparent), transparent 54%),
+      radial-gradient(48rem 34rem at 52% 96%, color-mix(in srgb, var(--mg-c3) 16%, transparent), transparent 56%),
+      radial-gradient(rgba(255,255,255,0.045) 1px, transparent 1px) !important;
+    background-size: auto, auto, auto, 28px 28px !important;
+  }
+  html:not(.dark) body {
+    background-image:
+      radial-gradient(56rem 38rem at 8% 6%, color-mix(in srgb, var(--mg-c1) 15%, transparent), transparent 58%),
+      radial-gradient(48rem 34rem at 92% 10%, color-mix(in srgb, var(--mg-c2) 13%, transparent), transparent 55%),
+      radial-gradient(44rem 32rem at 50% 96%, color-mix(in srgb, var(--mg-c3) 10%, transparent), transparent 58%) !important;
+  }
+  header, nav, .topbar, .top-bar, .navbar, .sidebar {
+    backdrop-filter: blur(26px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(26px) saturate(180%) !important;
+    border-color: rgba(255,255,255,0.14) !important;
+  }
+  html.dark header, html.dark .topbar, html.dark .top-bar, html.dark .sidebar {
+    background: rgba(11, 10, 24, 0.64) !important;
+  }
+  .card, .kpi-card, .stat-card, .panel, .chart-card, .table-card, .modal-card, .modal-content,
+  .summary-card, .slot-card, .account-card, .profile-card, .login-card, [class*="card"]:not(button):not(.btn) {
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(24px) saturate(175%) !important;
+    -webkit-backdrop-filter: blur(24px) saturate(175%) !important;
+    border-radius: 20px !important;
+    --mx: 50%; --my: 50%;
+    transition: transform .26s cubic-bezier(.22,1,.36,1), box-shadow .26s ease, border-color .26s ease !important;
+  }
+  html.dark .card, html.dark .kpi-card, html.dark .stat-card, html.dark .panel,
+  html.dark .chart-card, html.dark .table-card, html.dark .modal-card, html.dark .modal-content,
+  html.dark .summary-card, html.dark .slot-card, html.dark .account-card, html.dark .profile-card, html.dark .login-card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.095), rgba(255,255,255,0.022)) !important;
+    border: 1px solid rgba(255,255,255,0.13) !important;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.40), inset 0 1px 0 rgba(255,255,255,0.24) !important;
+  }
+  html:not(.dark) .card, html:not(.dark) .kpi-card, html:not(.dark) .stat-card,
+  html:not(.dark) .panel, html:not(.dark) .chart-card, html:not(.dark) .table-card,
+  html:not(.dark) .modal-card, html:not(.dark) .summary-card, html:not(.dark) .account-card,
+  html:not(.dark) .profile-card, html:not(.dark) .login-card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.88), rgba(255,255,255,0.54)) !important;
+    border: 1px solid rgba(255,255,255,0.88) !important;
+    box-shadow: 0 12px 34px rgba(15,23,42,0.08), inset 0 1px 0 rgba(255,255,255,0.98) !important;
+  }
+  .kpi-card::before, .stat-card::before, .account-card::before, .slot-card::before, .profile-card::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(115deg, transparent 28%, rgba(255,255,255,0.15) 46%, transparent 62%);
+    transform: translateX(-130%); transition: transform .78s cubic-bezier(.22,1,.36,1);
+  }
+  .kpi-card::after, .stat-card::after, .account-card::after, .slot-card::after, .profile-card::after {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    background: radial-gradient(280px circle at var(--mx) var(--my), rgba(255,255,255,0.15), transparent 62%);
+    opacity: 0; transition: opacity .3s ease;
+  }
+  .kpi-card:hover::before, .stat-card:hover::before, .account-card:hover::before, .slot-card:hover::before, .profile-card:hover::before { transform: translateX(130%); }
+  .kpi-card:hover::after, .stat-card:hover::after, .account-card:hover::after, .slot-card:hover::after, .profile-card:hover::after { opacity: 1; }
+  .kpi-card:hover, .stat-card:hover, .account-card:hover, .slot-card:hover, .profile-card:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, var(--mg-c1) 58%, transparent) !important;
+    box-shadow: 0 22px 52px rgba(0,0,0,0.42), 0 0 0 1px color-mix(in srgb, var(--mg-c1) 30%, transparent), inset 0 1px 0 rgba(255,255,255,0.34) !important;
+  }
+  button.btn-primary, .btn-primary, button[type="submit"] {
+    background: linear-gradient(135deg, var(--mg-c1), var(--mg-c2)) !important;
+    border: 1px solid rgba(255,255,255,0.28) !important;
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--mg-c1) 38%, transparent), inset 0 1px 0 rgba(255,255,255,0.38) !important;
+    border-radius: 999px !important;
+    color: #fff !important;
+    font-weight: 700 !important;
+    transition: transform .2s ease, box-shadow .2s ease !important;
+  }
+  button.btn-primary:hover, .btn-primary:hover, button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px color-mix(in srgb, var(--mg-c1) 50%, transparent), inset 0 1px 0 rgba(255,255,255,0.52) !important;
+  }
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--mg-c1) !important;
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--mg-c1) 24%, transparent) !important;
+    outline: none !important;
+  }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--mg-c1) 46%, transparent); border-radius: 999px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  @keyframes mgFadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  .kpi-card, .stat-card, .profile-card { animation: mgFadeUp .55s cubic-bezier(.22,1,.36,1) both; }
+  #mg-palette {
+    position: fixed; right: 16px; bottom: 16px; z-index: 9999;
+    display: flex; align-items: center; gap: 6px; padding: 7px 11px;
+    border-radius: 999px; background: rgba(12,11,24,0.76);
+    border: 1px solid rgba(255,255,255,0.20);
+    backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.48);
+  }
+  #mg-palette button { width: 15px; height: 15px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; padding: 0; transition: transform .18s ease; }
+  #mg-palette button:hover { transform: scale(1.25); }
+  #mg-palette button.active { border-color: #fff; transform: scale(1.18); }
+  @media (prefers-reduced-motion: reduce) {
+    .kpi-card::before, .stat-card::before, .profile-card::before { display: none !important; }
+  }
+</style>
 </head>
 <body>
   <!-- Animated Wave Background -->
@@ -1074,6 +1210,46 @@
         }
       });
     }
+</script>
+
+<div id="mg-palette" title="Switch Studio glass color (Alt+G to hide/show)">
+  <button style="background:#0ea5e9" data-mgt="cyan" aria-label="Cyan"></button>
+  <button style="background:#8b5cf6" data-mgt="violet" aria-label="Violet"></button>
+  <button style="background:#10b981" data-mgt="emerald" aria-label="Emerald"></button>
+  <button style="background:#f59e0b" data-mgt="gold" aria-label="Gold"></button>
+  <button style="background:#f43f5e" data-mgt="rose" aria-label="Rose"></button>
+  <button style="background:#6366f1" data-mgt="midnight" aria-label="Midnight"></button>
+</div>
+<script id="mg-studio-fx">
+(function(){
+  var key = 'mg-theme-studio-v2';
+  var cur = localStorage.getItem(key) || 'emerald';
+  document.documentElement.setAttribute('data-mg-theme', cur);
+  var pal = document.getElementById('mg-palette');
+  var btns = pal ? pal.querySelectorAll('button') : [];
+  function sync(t){ btns.forEach(function(b){ b.classList.toggle('active', b.dataset.mgt === t); }); }
+  sync(cur);
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var t = b.dataset.mgt;
+      document.documentElement.setAttribute('data-mg-theme', t);
+      localStorage.setItem(key, t);
+      sync(t);
+    });
+  });
+  document.addEventListener('pointermove', function(e){
+    var c = e.target && e.target.closest ? e.target.closest('.kpi-card,.stat-card,.account-card,.slot-card,.profile-card') : null;
+    if (!c) return;
+    var r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, {passive:true});
+  document.addEventListener('keydown', function(e){
+    if (e.altKey && e.key.toLowerCase() === 'g' && pal) {
+      pal.style.display = pal.style.display === 'none' ? 'flex' : 'none';
+    }
+  });
+})();
 </script>
 </body>
 </html>
