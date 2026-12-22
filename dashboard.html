@@ -1257,6 +1257,25 @@
     .kpi-card::before, .stat-card::before, .profile-card::before { display: none !important; }
   }
 </style>
+
+<style id="mg-select-fix">
+  html.dark, body.dark { color-scheme: dark !important; }
+  html.dark select, body.dark select,
+  html.dark select option, body.dark select option,
+  html.dark select optgroup, body.dark select optgroup {
+    background-color: #0f0d20 !important;
+    color: #f4f5ff !important;
+  }
+  html.dark select option:checked, html.dark select option:hover {
+    background-color: #312e5e !important;
+    color: #ffffff !important;
+  }
+  html:not(.dark) { color-scheme: light !important; }
+  html:not(.dark) select option {
+    background-color: #ffffff !important;
+    color: #120e24 !important;
+  }
+</style>
 </head>
 <body>
   <div class="app-shell">
